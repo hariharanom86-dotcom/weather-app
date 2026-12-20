@@ -1,0 +1,205 @@
+@media (max-width: 1024px) {
+  .hero_section {
+    align-items: center;
+  }
+
+  .weather_layout {
+    grid-template-columns: 1fr;
+  }
+
+  .details_section {
+    min-height: auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .app_header,
+  .dashboard,
+  .app_footer {
+    width: min(100% - 32px, 1180px);
+  }
+
+  .app_header {
+    height: 72px;
+  }
+
+  .current_date {
+    display: none;
+  }
+
+  .dashboard {
+    padding-top: 28px;
+  }
+
+  .hero_section {
+    display: block;
+  }
+
+  .hero_heading h1 {
+    letter-spacing: -2.5px;
+  }
+
+  .search_section {
+    width: 100%;
+    margin-top: 24px;
+  }
+
+  .recent_searches {
+    overflow-x: auto;
+    padding-bottom: 4px;
+  }
+
+  .recent_searches button {
+    white-space: nowrap;
+  }
+
+  .weather_card {
+    min-height: 390px;
+  }
+}
+
+@media (max-width: 520px) {
+  .app_header,
+  .dashboard,
+  .app_footer {
+    width: min(100% - 24px, 1180px);
+  }
+
+  .brand {
+    font-size: 15px;
+  }
+
+  .brand_mark {
+    width: 30px;
+    height: 30px;
+  }
+
+  .location_button {
+    width: 42px;
+    justify-content: center;
+    padding: 0;
+    font-size: 0;
+  }
+
+  .location_button span {
+    font-size: 18px;
+  }
+
+  .hero_heading h1 {
+    font-size: 40px;
+  }
+
+  .search_control {
+    height: 54px;
+  }
+
+  .search_button {
+    height: 42px;
+    padding: 0 12px;
+  }
+
+  .weather_layout {
+    gap: 14px;
+  }
+
+  .weather_card {
+    min-height: 370px;
+    padding: 20px;
+  }
+
+  .weather_card_header {
+    align-items: flex-start;
+  }
+
+  .city_name {
+    font-size: 24px;
+  }
+
+  .weather_main {
+    min-height: 220px;
+  }
+
+  .temperature_value {
+    font-size: 72px;
+  }
+
+  .weather_icon {
+    width: 132px;
+    height: 132px;
+    font-size: 86px;
+  }
+
+  .weather_extremes div {
+    padding-left: 10px;
+  }
+
+  .details_section {
+    padding: 16px;
+  }
+
+  .details_grid {
+    grid-template-columns: 1fr;
+  }
+
+  .detail_card {
+    min-height: 82px;
+  }
+}
+
+@media (max-width: 380px) {
+  .weather_card {
+    padding: 16px;
+  }
+
+  .weather_card_header {
+    gap: 8px;
+  }
+
+  .weather_actions {
+    gap: 5px;
+  }
+
+  .unit_button {
+    padding-right: 6px;
+    padding-left: 6px;
+  }
+
+  .refresh_button {
+    width: 34px;
+    min-width: 34px;
+  }
+
+  .weather_main {
+    gap: 0;
+  }
+
+  .temperature_value {
+    font-size: 60px;
+    letter-spacing: -5px;
+  }
+
+  .weather_icon {
+    width: 104px;
+    height: 104px;
+    font-size: 68px;
+  }
+
+  .weather_extremes div {
+    padding-left: 7px;
+  }
+
+  .sun_times {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

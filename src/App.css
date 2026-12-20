@@ -36,3 +36,7 @@
     transform: rotate(360deg);
   }
 }
+@import './styles/global.css';
+@import './styles/app.css';
+@import './styles/weather.css';
+@import './styles/responsive.css';
